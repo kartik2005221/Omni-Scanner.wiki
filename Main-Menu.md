@@ -1,5 +1,3 @@
-# 📜 Omni Scanner – Main Menu Documentation
-
 [← Back](Home)
 
 
