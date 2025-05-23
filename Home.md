@@ -1,4 +1,4 @@
-# Omni Scanner
+# 🔍 Omni-Scanner: The Ethical Network Reconnaissance Toolkit 🔍
 
 **Discover. Analyze. Secure.**  
 A Python-powered network scanning suite for ethical hackers, sysadmins, and security enthusiasts.
