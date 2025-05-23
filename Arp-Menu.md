@@ -101,7 +101,7 @@ This menu provides three methods to identify and analyze devices on your network
 
 ---
 ## 📚 Menu
-- [Home}(Home)
+- [Home](Home)
 - [Main Menu Navigation](Main-Menu)
 - [Scan full network](Arp-Menu)
 - [Ping custom IP](Ping-Menu)
