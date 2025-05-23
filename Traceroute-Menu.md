@@ -49,7 +49,7 @@ This menu allows you to track any IP address or domain name to find the path of 
 
 ---
 ## 📚 Menu
-- [Home}(Home)
+- [Home](Home)
 - [Main Menu Navigation](Main-Menu)
 - [Scan full network](Arp-Menu)
 - [Ping custom IP](Ping-Menu)
