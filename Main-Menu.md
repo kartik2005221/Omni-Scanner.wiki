@@ -1,4 +1,5 @@
 # 📜 Omni Scanner – Main Menu Documentation
+[← Back](../Home)
 
 Welcome to the interactive CLI main menu of **Omni Scanner**. Below is a detailed breakdown of each feature and when to use it.
 
