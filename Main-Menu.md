@@ -160,7 +160,7 @@ Unlock full functionality for advanced features.
 ___
 
 ## 📚 Menu
-- [Home}(Home)
+- [Home](Home)
 - [Main Menu Navigation](Main-Menu)
 - [Scan full network](Arp-Menu)
 - [Ping custom IP](Ping-Menu)
