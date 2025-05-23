@@ -159,6 +159,15 @@ Unlock full functionality for advanced features.
 - Nmap 7.80+  
 - Root privileges for some modules  
 - Internet access for MAC lookups
+___
+
+## 📚 Menu
+- [Home}(Home)
+- [Main Menu Navigation](Main-Menu)
+- [Scan full network](Arp-Menu)
+- [Ping custom IP](Ping-Menu)
+- [Traceroute](Traceroute-Menu)
+- [Advanced IP Scan](Advance-IP-Menu)
 
 ---
 
