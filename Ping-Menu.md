@@ -78,7 +78,7 @@ This menu allows advanced customization of ICMP (Internet Control Message Protoc
 
 ---
 ## 📚 Menu
-- [Home}(Home)
+- [Home](Home)
 - [Main Menu Navigation](Main-Menu)
 - [Scan full network](Arp-Menu)
 - [Ping custom IP](Ping-Menu)
